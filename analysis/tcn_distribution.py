@@ -141,7 +141,7 @@ tf.random.set_seed(RANDOM_SEED)
 # ============================================================================
 # Multi-Horizon Configuration
 # ============================================================================
-USE_SHARED_BINS = True     # If True, all heads output 341 bins (range [-150, +190])
+USE_SHARED_BINS = False    # If True, all heads output 341 bins (range [-150, +190])
 LAMBDA_CURVE = 0           # Curve smoothness OFF - backbone already provides smoothness
 LAMBDA_VARMONO = 1e-3      # Variance monotonicity penalty weight (guardrail only)
 
