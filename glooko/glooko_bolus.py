@@ -192,7 +192,7 @@ class GlookoClient:
             "splitByDay": "false",
         }
         
-        # Add bolus and carb-related series
+        # Add bolus, carb, and pump lifecycle series
         bolus_series = [
             "deliveredBolus",
             "suggestedBolus",
@@ -206,6 +206,13 @@ class GlookoClient:
             # Carb series
             "gkCarb",
             "carbNonManual",
+            # Pump lifecycle / site change series
+            "siteChange",
+            "reservoirChange",
+            "podActivation",
+            "pumpAlarm",
+            "suspend",
+            "resume",
         ]
 
         url = urljoin(self.api_base, ENDPOINTS["graph_data"])
